@@ -1,0 +1,409 @@
+ind,site,month,pan-trap,body_size,environment,family,genus,species,sex
+1,arroyo claro,Nov,amarillo,1.54,Semi-natural,Apidae,Ceratina,C. (Rhysoceratina) montana (Holmberg),fem
+2,arroyo claro,Nov,amarillo,1.3,Semi-natural,Halictidae,Dialictus,D. sp. 4,fem
+3,arroyo claro,Nov,amarillo,2.03,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+4,arroyo claro,Nov,amarillo,2.52,Semi-natural,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+5,arroyo claro,Nov,amarillo,2.66,Semi-natural,Halictidae,Augochloropsis,A. erato (Holmberg),fem
+6,db3,Nov,blanco,2.84,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+7,db3,Nov,blanco,2.94,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+8,db3,Nov,blanco,2.84,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+9,db3,Nov,blanco,3.02,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+10,db3,Nov,blanco,3.02,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+11,db3,Nov,blanco,2.97,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+12,db3,Nov,blanco,2.91,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+13,db3,Nov,blanco,2.89,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+14,db3,Nov,blanco,3.03,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+15,db3,Nov,blanco,2.78,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+16,db3,Nov,blanco,3.06,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+17,db3,Nov,blanco,2.66,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+18,db3,Nov,blanco,2.96,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+19,db3,Nov,blanco,2.95,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+19,db3,Nov,blanco,2.77,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+20,db3,Nov,blanco,2.18,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+21,db3,Nov,blanco,2.89,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+22,db3,Nov,blanco,2.7,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+23,db3,Nov,blanco,2.73,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+24,db3,Nov,blanco,2.83,Agroecological,Halictidae,Augochloropsis,A. erato (Holmberg),fem
+25,db3,Nov,blanco,3.93,Agroecological,Megachilidae,Megachile,M. (Pseudocentron) sp. 1,fem
+26,db3,Nov,blanco,2.18,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+27,db3,Nov,blanco,3.62,Agroecological,Apidae,Apis,A. mellifera (L.),fem
+28,v1,Nov,amarillo,2.64,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+29,v1,Nov,amarillo,1.57,Agroecological,Halictidae,Dialictus,D. sp. 1,fem
+30,v1,Nov,amarillo,1.8,Agroecological,Halictidae,Dialictus,D. sp. 1,fem
+31,v1,Nov,amarillo,1.5,Agroecological,Halictidae,Dialictus,D. sp. 1,fem
+32,v1,Nov,amarillo,2.16,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+33,db3,Dec,azul,2.94,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+34,db3,Dec,azul,2.93,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+35,db3,Dec,azul,6.01,Agroecological,Apidae,Xylocopa,X. (Nanoxylocopa) ciliata (Burmeister),fem
+36,db3,Dec,azul,3.35,Agroecological,Apidae,Apis,A. mellifera (L.),fem
+37,db3,Dec,azul,3.46,Agroecological,Apidae,Melissodes,M. tintinnans (Holmberg),fem
+38,v1,Nov,azul,3.58,Agroecological,Apidae,Apis,A. mellifera (L.),fem
+39,v1,Nov,azul,1.67,Agroecological,Halictidae,Dialictus,D. sp. 1,fem
+40,v1,Nov,azul,1.79,Agroecological,Halictidae,Dialictus,D. sp. 1,fem
+41,v1,Nov,azul,2.24,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+42,v1,Nov,azul,2.07,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+43,db3,Nov,amarillo,2.81,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+44,db3,Nov,amarillo,2.82,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+45,db3,Nov,amarillo,2.98,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+46,db3,Nov,amarillo,3.08,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+47,db3,Nov,amarillo,2.47,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+48,db3,Nov,amarillo,3,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+49,db3,Nov,amarillo,2.97,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+50,db3,Nov,amarillo,3.06,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+51,db3,Nov,amarillo,2.68,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+52,db3,Nov,amarillo,2.78,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+53,db3,Nov,amarillo,2.94,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+54,db3,Nov,amarillo,2.83,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+55,db3,Nov,amarillo,3.17,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+56,db3,Nov,amarillo,3.08,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+57,db3,Nov,amarillo,3,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+58,db3,Nov,amarillo,2.9,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+59,db3,Nov,amarillo,2.87,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+60,db3,Nov,amarillo,2.89,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+61,db3,Nov,amarillo,2.94,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+62,db3,Nov,amarillo,2.74,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+63,db3,Nov,amarillo,2.78,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+64,db3,Nov,amarillo,2.77,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+65,db3,Nov,amarillo,2.9,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+66,db3,Nov,amarillo,2.61,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+67,db3,Nov,amarillo,2.79,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+68,db3,Nov,amarillo,2.89,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+69,db3,Nov,amarillo,2.72,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+70,db3,Nov,amarillo,2.31,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+71,db3,Nov,amarillo,2.2,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+72,db3,Nov,amarillo,2.33,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+73,db3,Nov,amarillo,2.94,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+74,db3,Nov,amarillo,2.8,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+75,db3,Nov,amarillo,2.84,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+76,db3,Nov,amarillo,2.65,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+77,db3,Nov,amarillo,2.76,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+78,db3,Nov,amarillo,2.72,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+79,db3,Nov,amarillo,2.8,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+80,db3,Nov,amarillo,2.66,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+81,db3,Nov,amarillo,2.63,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+82,db3,Nov,amarillo,2.75,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+83,db3,Nov,amarillo,2.71,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+84,db3,Nov,amarillo,3.1,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+85,db3,Nov,amarillo,2.82,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+86,db3,Nov,amarillo,2.86,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+87,db3,Nov,amarillo,2.38,Agroecological,Halictidae,Augochloropsis,A. erato (Holmberg),fem
+88,db3,Nov,amarillo,2.34,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+89,db3,Nov,amarillo,2.31,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+90,db3,Nov,amarillo,5.8,Agroecological,Apidae,Xylocopa,X. (Schoennherria) splendidula (Lepeletier),fem
+91,v2,Nov,amarillo,2.31,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+92,v2,Nov,amarillo,2.47,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+93,v2,Nov,amarillo,2.38,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+94,v2,Nov,amarillo,2.26,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+95,v2,Nov,amarillo,1.68,Agroecological,Halictidae,Dialictus,D. sp. 1,fem
+96,arg12,Nov,blanco,2.93,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+97,arg12,Nov,blanco,2.25,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+98,arg12,Nov,blanco,2.25,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+99,arg12,Nov,blanco,2.24,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+100,arg12,Nov,blanco,2.12,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+101,arroyo claro,Nov,blanco,2.79,Semi-natural,Halictidae,Augochloropsis,A. erato (Holmberg),fem
+102,arroyo claro,Nov,blanco,2.63,Semi-natural,Halictidae,Augochloropsis,A. berenice (Smith),fem
+103,arroyo claro,Nov,blanco,2.72,Semi-natural,Halictidae,Augochloropsis,A. erato (Holmberg),fem
+104,arroyo claro,Nov,blanco,2.62,Semi-natural,Halictidae,Augochloropsis,A. erato (Holmberg),fem
+105,arroyo claro,Nov,blanco,3.64,Semi-natural,Apidae,Apis,A. mellifera (L.),fem
+106,arroyo claro,Nov,blanco,3.68,Semi-natural,Apidae,Apis,A. mellifera (L.),fem
+107,arroyo claro,Nov,blanco,3.4,Semi-natural,Apidae,Apis,A. mellifera (L.),fem
+108,arroyo claro,Nov,blanco,2.09,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+109,arroyo claro,Nov,blanco,2.22,Semi-natural,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+110,arroyo claro,Nov,blanco,3.55,Semi-natural,Apidae,Apis,A. mellifera (L.),fem
+111,arroyo claro,Nov,blanco,2.72,Semi-natural,Halictidae,Augochloropsis,A. berenice (Smith),fem
+112,arroyo claro,Nov,blanco,2.54,Semi-natural,Halictidae,Augochloropsis,A. berenice (Smith),fem
+113,arroyo claro,Nov,blanco,3.75,Semi-natural,Apidae,Apis,A. mellifera (L.),fem
+114,arroyo claro,Nov,blanco,2.14,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+115,arroyo claro,Nov,blanco,2.12,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+116,arroyo claro,Nov,blanco,1.73,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+117,arroyo claro,Nov,blanco,1.59,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+118,arg7,Nov,amarillo,2.84,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+119,arg7,Nov,amarillo,2.83,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+120,arg7,Nov,amarillo,2.71,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+121,arg7,Nov,amarillo,2.23,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+122,arg7,Nov,amarillo,2.41,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+123,arg7,Nov,amarillo,2.78,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+124,arg7,Nov,amarillo,2.58,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+125,arg7,Nov,amarillo,2.75,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+126,arg7,Nov,amarillo,2.32,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+127,arg7,Nov,amarillo,2.49,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+128,arg7,Nov,amarillo,2.75,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+129,arg7,Nov,amarillo,3.01,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+130,arg7,Nov,amarillo,2.77,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+131,arg7,Nov,amarillo,2.76,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+132,arg7,Nov,amarillo,2.77,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+133,arg7,Nov,amarillo,2.63,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+134,arg7,Nov,amarillo,2.3,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+135,arg7,Nov,amarillo,2.53,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+136,arg7,Nov,amarillo,2.43,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+137,arg7,Nov,amarillo,2.53,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+138,arg7,Nov,amarillo,2.61,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+139,arg7,Nov,amarillo,2.79,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+140,arg7,Nov,amarillo,2.53,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+141,arg7,Nov,amarillo,2.76,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+142,arg7,Nov,amarillo,2.61,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+143,arg7,Nov,amarillo,2.84,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+144,arg7,Nov,amarillo,2.21,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+145,arg7,Nov,amarillo,2.71,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+146,arg7,Nov,amarillo,2.34,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+147,arg7,Nov,amarillo,2.53,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+148,arg7,Nov,amarillo,2.29,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+149,arg7,Nov,amarillo,2.28,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+150,arg7,Nov,amarillo,2.4,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+151,arg7,Nov,amarillo,2.28,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+152,arg7,Nov,amarillo,2.75,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+153,arg7,Nov,amarillo,3,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+154,arg7,Nov,amarillo,2.45,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+155,arg7,Nov,amarillo,2.08,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+156,arg7,Nov,amarillo,2.54,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+157,arg7,Nov,amarillo,2.34,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+158,arg7,Nov,amarillo,2.08,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+159,arg7,Nov,amarillo,2.52,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+160,arg7,Nov,amarillo,2.17,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+161,arg7,Nov,amarillo,2.28,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+162,arg7,Nov,amarillo,1.63,Agroecological,Halictidae,Dialictus,D. sp. 1,fem
+163,arg7,Nov,amarillo,2.2,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+164,arg7,Nov,amarillo,2.26,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+165,arg7,Nov,azul,3.82,Agroecological,Apidae,Apis,A. mellifera (L.),fem
+166,arg7,Nov,azul,2.77,Agroecological,Halictidae,Augochloropsis,A. erato (Holmberg),fem
+167,arg7,Nov,azul,2.26,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+168,arg7,Nov,azul,3.45,Agroecological,Apidae,Apis,A. mellifera (L.),fem
+169,arg7,Nov,azul,3.62,Agroecological,Apidae,Apis,A. mellifera (L.),fem
+170,arg7,Nov,azul,3.34,Agroecological,Apidae,Apis,A. mellifera (L.),fem
+171,arg12,Dec,azul,3.27,Agroecological,Apidae,Melissodes,M. tintinnans (Holmberg),fem
+172,arg12,Dec,azul,3.84,Agroecological,Apidae,Apis,A. mellifera (L.),fem
+173,via,Dec,azul,1.96,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+174,via,Dec,azul,2.64,Semi-natural,Halictidae,Augochloropsis,A. berenice (Smith),fem
+175,via,Dec,azul,3.68,Semi-natural,Apidae,Apis,A. mellifera (L.),fem
+176,via,Dec,blanco,2.23,Semi-natural,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+177,via,Dec,blanco,2.54,Semi-natural,Halictidae,Augochloropsis,A. berenice (Smith),fem
+178,via,Dec,blanco,2.22,Semi-natural,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+179,via,Nov,amarillo,2.71,Semi-natural,Halictidae,Augochloropsis,A. erato (Holmberg),fem
+180,via,Nov,amarillo,1.69,Semi-natural,Halictidae,Dialictus,D. sp. 3,fem
+181,via,Nov,amarillo,1.23,Semi-natural,Halictidae,Dialictus,D. sp. 4,fem
+182,via,Nov,amarillo,1.45,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+183,via,Nov,amarillo,1.28,Semi-natural,Halictidae,Dialictus,D. sp. 4,fem
+184,via,Nov,amarillo,1.68,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+185,via,Nov,amarillo,1.74,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+187,via,Nov,amarillo,1.66,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+188,via,Nov,amarillo,1.72,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+189,via,Nov,amarillo,1.53,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+190,via,Nov,amarillo,1.66,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+191,via,Nov,amarillo,1.64,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+192,via,Nov,amarillo,2.15,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+193,via,Nov,amarillo,1.57,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+194,via,Nov,amarillo,1.63,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+195,via,Nov,amarillo,1.35,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+196,via,Nov,amarillo,1.45,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+197,via,Nov,amarillo,1.26,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+198,olsen2,Nov,azul,5.74,Conventional,Apidae,Xylocopa,X. (Nanoxylocopa) ciliata (Burmeister),fem
+199,db10,Nov,azul,2.25,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+200,via,Nov,blanco,2.2,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+201,via,Nov,blanco,2.22,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+202,olsen2,Nov,amarillo,2.2,Conventional,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+203,olsen1,Nov,azul,3.27,Conventional,Megachilidae,Megachile,M. (Chrysosarus) jenseni (Friese),fem
+204,olsen1,Nov,azul,6.29,Conventional,Apidae,Xylocopa,X. (Schoennherria) splendidula (Lepeletier),male
+205,26o,Nov,azul,6.01,Conventional,Apidae,Xylocopa,X. (Schoennherria) splendidula (Lepeletier),fem
+206,26o,Nov,amarillo,1.72,Conventional,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+207,26o,Nov,amarillo,2.5,Conventional,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+208,26o,Nov,amarillo,2.03,Conventional,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+209,26o,Nov,amarillo,2,Conventional,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+210,26o,Nov,amarillo,1.43,Conventional,Halictidae,Dialictus,D. sp. 1,fem
+211,olsen1,Nov,amarillo,1.13,Conventional,Halictidae,Dialictus,D. sp. 1,fem
+212,db13,Nov,azul,2.77,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+213,db13,Nov,azul,2.73,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+214,db13,Nov,azul,2.96,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+215,db13,Nov,azul,3.25,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+216,db13,Nov,azul,1.47,Agroecological,Halictidae,Dialictus,D. sp. 4,fem
+217,db13,Nov,azul,2.24,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+218,arroyo claro,Nov,azul,3.7,Semi-natural,Apidae,Apis,A. mellifera (L.),fem
+219,arroyo claro,Nov,azul,2.11,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+220,arroyo claro,Nov,azul,2.95,Semi-natural,Halictidae,Augochloropsis,A. berenice (Smith),fem
+221,arroyo claro,Nov,azul,2.19,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+222,arroyo claro,Nov,azul,1.23,Semi-natural,Halictidae,Dialictus,D. autranellus (Vachal),fem
+223,arroyo claro,Nov,azul,1.3,Semi-natural,Andrenidae,Spinoliella,S. sp. 1,male
+224,arroyo claro,Nov,azul,1.31,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+225,arroyo claro,Nov,azul,2.66,Semi-natural,Halictidae,Augochloropsis,A. erato (Holmberg),fem
+226,arroyo claro,Nov,azul,2.97,Semi-natural,Halictidae,Augochloropsis,A. erato (Holmberg),fem
+227,arroyo claro,Nov,azul,2.2,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+228,arroyo claro,Nov,azul,2.03,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+229,arroyo claro,Nov,azul,1.23,Semi-natural,Andrenidae,Spinoliella,S. sp. 1,male
+230,arroyo claro,Nov,azul,2.19,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+231,arroyo claro,Nov,azul,2.98,Semi-natural,Halictidae,Augochloropsis,A. erato (Holmberg),fem
+232,arroyo claro,Nov,azul,2.83,Semi-natural,Halictidae,Augochloropsis,A. erato (Holmberg),fem
+233,arroyo claro,Nov,azul,1.99,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+234,arroyo claro,Nov,azul,2.27,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+235,bajo,Nov,amarillo,2.12,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+236,bajo,Nov,amarillo,1.55,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+237,bajo,Nov,amarillo,1.61,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+238,bajo,Nov,amarillo,1.44,Semi-natural,Halictidae,Halictillus,H. amplilobus (Gonzalez-Vaquero),fem
+239,bajo,Nov,amarillo,1.38,Semi-natural,Halictidae,Halictillus,H. amplilobus (Gonzalez-Vaquero),fem
+240,bajo,Nov,amarillo,1.54,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+241,bajo,Nov,amarillo,1.65,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+242,bajo,Nov,amarillo,1.54,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+243,bajo,Nov,amarillo,1.74,Semi-natural,Halictidae,Halictillus,H. amplilobus (Gonzalez-Vaquero),fem
+244,bajo,Nov,amarillo,1.55,Semi-natural,Halictidae,Halictillus,H. amplilobus (Gonzalez-Vaquero),fem
+245,bajo,Nov,amarillo,1.44,Semi-natural,Halictidae,Halictillus,H. amplilobus (Gonzalez-Vaquero),fem
+246,bajo,Nov,amarillo,1.69,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+247,bajo,Nov,amarillo,1.53,Semi-natural,Halictidae,Halictillus,H. amplilobus (Gonzalez-Vaquero),fem
+248,bajo,Nov,amarillo,1.44,Semi-natural,Halictidae,Halictillus,H. amplilobus (Gonzalez-Vaquero),fem
+249,bajo,Nov,amarillo,1.44,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+250,bajo,Nov,amarillo,1.6,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+251,bajo,Nov,amarillo,1.4,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+252,bajo,Nov,amarillo,1.62,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+253,bajo,Nov,amarillo,1.36,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+254,bajo,Nov,amarillo,1.45,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+255,bajo,Nov,amarillo,1.51,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+256,bajo,Nov,amarillo,1.59,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+257,bajo,Nov,azul,2.05,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+258,bajo,Nov,azul,1.58,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+259,bajo,Nov,azul,1.58,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+260,bajo,Nov,azul,2.21,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+261,bajo,Nov,azul,1.66,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+262,bajo,Nov,azul,2.25,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+263,bajo,Nov,azul,1.64,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+264,bajo,Nov,azul,1.55,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+265,bajo,Nov,azul,1.66,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+266,bajo,Nov,azul,1.72,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+267,bajo,Nov,azul,1.6,Semi-natural,Halictidae,Halictillus,H. amplilobus (Gonzalez-Vaquero),fem
+268,bajo,Nov,azul,1.77,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+269,bajo,Nov,azul,1.42,Semi-natural,Apidae,Ceratina,C. (Rhysoceratina) pusilla (Roig Alsina),fem
+270,bajo,Nov,azul,1.66,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+271,bajo,Nov,azul,1.62,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+272,bajo,Nov,azul,1.66,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+273,bajo,Nov,azul,1.55,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+274,bajo,Nov,azul,1.68,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+275,bajo,Nov,azul,1.47,Semi-natural,Halictidae,Halictillus,H. amplilobus (Gonzalez-Vaquero),fem
+276,bajo,Nov,azul,1.74,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+277,bajo,Nov,azul,1.55,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+278,bajo,Nov,azul,1.69,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+279,bajo,Nov,azul,1.64,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+280,db10,Nov,amarillo,2.96,Agroecological,Halictidae,Augochloropsis,A. erato (Holmberg),fem
+281,db10,Nov,amarillo,2.16,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+282,juncos,Nov,amarillo,2.74,Semi-natural,Halictidae,Augochloropsis,A. erato (Holmberg),fem
+283,juncos,Nov,amarillo,2.29,Semi-natural,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+284,juncos,Nov,amarillo,3.04,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+285,juncos,Nov,amarillo,2.22,Semi-natural,Halictidae,Augochloropsis,A. erato (Holmberg),fem
+286,juncos,Nov,amarillo,2.15,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+287,juncos,Nov,amarillo,2.15,Semi-natural,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+288,juncos,Nov,amarillo,2.13,Semi-natural,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+289,juncos,Nov,amarillo,1.38,Semi-natural,Halictidae,Halictillus,H. amplilobus (Gonzalez-Vaquero),fem
+290,juncos,Nov,amarillo,1.35,Semi-natural,Halictidae,Dialictus,D. sp. 4,fem
+291,usner,Nov,blanco,3.66,Conventional,Apidae,Apis,A. mellifera (L.),fem
+292,usner,Nov,blanco,5.83,Conventional,Apidae,Xylocopa,X. (Schoennherria) splendidula (Lepeletier),fem
+293,db10,Nov,blanco,2.7,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+294,db10,Nov,blanco,2.44,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+295,db10,Nov,blanco,2.09,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+296,db13,Nov,blanco,1.56,Agroecological,Halictidae,Dialictus,D. sp. 1,fem
+297,db13,Nov,blanco,2.39,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+298,db13,Nov,blanco,2.31,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+299,arg12,Nov,azul,2.85,Agroecological,Halictidae,Augochloropsis,A. erato (Holmberg),fem
+300,arg12,Nov,azul,2.91,Agroecological,Halictidae,Augochloropsis,A. erato (Holmberg),fem
+301,arg12,Nov,azul,2.9,Agroecological,Halictidae,Augochloropsis,A. erato (Holmberg),fem
+302,arg12,Nov,azul,2.45,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+303,arg12,Nov,azul,2.09,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+304,arg12,Nov,azul,2.1,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+305,arg12,Nov,azul,2.29,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+306,usner,Nov,amarillo,2.66,Conventional,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+307,usner,Nov,amarillo,2.35,Conventional,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+308,usner,Nov,amarillo,2.38,Conventional,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+309,usner,Nov,amarillo,2.47,Conventional,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+310,usner,Nov,amarillo,2.28,Conventional,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+311,usner,Nov,amarillo,2.57,Conventional,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+312,usner,Nov,amarillo,2.4,Conventional,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+313,usner,Nov,amarillo,2.33,Conventional,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+314,usner,Nov,amarillo,2.54,Conventional,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+315,via,Nov,azul,1.62,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+316,via,Nov,azul,1.66,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+317,via,Nov,azul,1.52,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+318,via,Nov,azul,1.72,Semi-natural,Halictidae,Dialictus,D. sp. 3,fem
+319,via,Nov,azul,1.53,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+320,via,Nov,azul,2.01,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+321,via,Nov,azul,1.61,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+322,via,Nov,azul,1.64,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+323,via,Nov,azul,5.21,Semi-natural,Apidae,Xylocopa,X. (Nanoxylocopa) ciliata (Burmeister),fem
+324,juncos,Nov,blanco,3.36,Semi-natural,Apidae,Apis,A. mellifera (L.),fem
+325,juncos,Nov,blanco,2.56,Semi-natural,Halictidae,Augochloropsis,A. erato (Holmberg),fem
+326,juncos,Nov,azul,1.49,Semi-natural,Halictidae,Dialictus,D. sp. 1,fem
+327,juncos,Nov,azul,2.03,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+328,db13,Nov,amarillo,2.09,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+329,db13,Nov,amarillo,2.37,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+330,db13,Nov,amarillo,1.41,Agroecological,Halictidae,Dialictus,D. sp. 3,fem
+331,db13,Nov,amarillo,1.66,Agroecological,Halictidae,Dialictus,D. sp. 3,fem
+332,db13,Nov,amarillo,2.36,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+333,db13,Nov,amarillo,2.26,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+334,db13,Nov,amarillo,2.48,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+335,db13,Nov,amarillo,1.68,Agroecological,Halictidae,Dialictus,D. sp. 3,fem
+336,db13,Nov,amarillo,2.34,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+337,db13,Nov,amarillo,2.17,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+338,denis,Nov,azul,2.4,Conventional,Andrenidae,Psaenythia,P. sp. 1,male
+339,v2,Nov,blanco,2.28,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+340,db3,Nov,azul,2.86,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+341,db3,Nov,azul,3.62,Agroecological,Apidae,Apis,A. mellifera (L.),fem
+342,db3,Nov,azul,5.82,Agroecological,Apidae,Xylocopa,X. (Nanoxylocopa) ciliata (Burmeister),fem
+343,db3,Nov,azul,2.28,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+344,db3,Nov,azul,3.07,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+345,db3,Nov,azul,3.02,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+346,db3,Nov,azul,2.55,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+347,db3,Nov,azul,2.69,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+348,db3,Nov,azul,3.14,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+349,db3,Nov,azul,2.58,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+350,db3,Nov,azul,2.86,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+351,db3,Nov,azul,2.86,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+352,db3,Nov,azul,2.87,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+353,bajo,Nov,blanco,1.59,Semi-natural,Halictidae,Dialictus,D. sp. 3,fem
+354,bajo,Nov,blanco,1.57,Semi-natural,Halictidae,Dialictus,D. sp. 3,fem
+355,bajo,Nov,blanco,1.58,Semi-natural,Halictidae,Dialictus,D. sp. 3,fem
+356,bajo,Nov,blanco,2.16,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+357,arg7,Nov,blanco,3.55,Agroecological,Apidae,Apis,A. mellifera (L.),fem
+358,arg7,Nov,blanco,2.72,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+359,arg7,Nov,blanco,2.27,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+360,v2,Nov,azul,3.06,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+361,v1,Nov,blanco,3.24,Agroecological,Apidae,Apis,A. mellifera (L.),fem
+362,v1,Nov,blanco,3.72,Agroecological,Apidae,Apis,A. mellifera (L.),fem
+363,v1,Nov,blanco,1.59,Agroecological,Halictidae,Dialictus,D. sp. 1,fem
+364,v1,Nov,blanco,1.57,Agroecological,Halictidae,Dialictus,D. sp. 3,fem
+365,olsen1,Nov,blanco,1.43,Conventional,Halictidae,Dialictus,D. sp. 4,fem
+366,arg7,Dec,blanco,3.61,Agroecological,Apidae,Apis,A. mellifera (L.),fem
+367,arg7,Dec,blanco,3.57,Agroecological,Apidae,Apis,A. mellifera (L.),fem
+368,arg7,Dec,blanco,1.45,Agroecological,Halictidae,Halictillus,H. amplilobus (Gonzalez-Vaquero),fem
+369,arroyo claro,Dec,azul,1.61,Semi-natural,Halictidae,Halictillus,H. amplilobus (Gonzalez-Vaquero),fem
+370,arroyo claro,Dec,azul,1.2,Semi-natural,Halictidae,Dialictus,D. autranellus (Vachal),fem
+371,arroyo claro,Dec,azul,3.3,Semi-natural,Apidae,Melissodes,M. tintinnans (Holmberg),fem
+372,arroyo claro,Dec,azul,3.38,Semi-natural,Apidae,Melissodes,M. tintinnans (Holmberg),fem
+373,arg12,Dec,blanco,2,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+374,v1,Dec,amarillo,1.71,Agroecological,Halictidae,Dialictus,D. sp. 3,fem
+375,arroyo claro,Dec,amarillo,1.37,Semi-natural,Halictidae,Dialictus,D. sp. 4,fem
+376,arroyo claro,Dec,amarillo,1.45,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),male
+377,arroyo claro,Dec,amarillo,1.39,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),male
+378,arg7,Dec,amarillo,3.44,Agroecological,Apidae,Apis,A. mellifera (L.),fem
+379,arroyo claro,Dec,blanco,1.32,Semi-natural,Halictidae,Halictillus,H. amplilobus (Gonzalez-Vaquero),fem
+380,arroyo claro,Dec,blanco,1.42,Semi-natural,Halictidae,Halictillus,H. amplilobus (Gonzalez-Vaquero),fem
+381,v1,Dec,azul,3.2,Agroecological,Apidae,Melissodes,M. tintinnans (Holmberg),fem
+382,v1,Dec,azul,3.59,Agroecological,Apidae,Melissodes,M. tintinnans (Holmberg),fem
+383,db3,Dec,blanco,3,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+384,db3,Dec,blanco,2.96,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+385,26o,Dec,amarillo,1.33,Conventional,Halictidae,Halictillus,H. amplilobus (Gonzalez-Vaquero),fem
+386,juncos,Dec,amarillo,2.72,Semi-natural,Halictidae,Augochloropsis,A. berenice (Smith),fem
+387,juncos,Dec,amarillo,2.51,Semi-natural,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+388,juncos,Dec,amarillo,1.53,Semi-natural,Halictidae,Dialictus,D. sp. 3,fem
+389,bajo,Dec,amarillo,2.38,Semi-natural,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+390,db10,Dec,blanco,3.6,Agroecological,Apidae,Apis,A. mellifera (L.),fem
+391,olsen1,Dec,amarillo,1.94,Conventional,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+392,denis,Dec,amarillo,2.27,Conventional,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+393,denis,Dec,amarillo,2.28,Conventional,Halictidae,Augochloropsis,A. berenice (Smith),fem
+394,arg7,Dec,azul,3.78,Agroecological,Apidae,Apis,A. mellifera (L.),fem
+395,arg7,Dec,azul,1.68,Agroecological,Halictidae,Dialictus,D. sp. 3,fem
+396,db10,Dec,azul,3,Agroecological,Halictidae,Augochloropsis,A. berenice (Smith),fem
+397,db10,Dec,azul,1.67,Agroecological,Halictidae,Dialictus,D. sp. 3,fem
+398,db3,Dec,amarillo,2.4,Agroecological,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+399,usner,Dec,amarillo,2.34,Conventional,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+400,via,Dec,amarillo,2.25,Semi-natural,Halictidae,Augochloropsis,A. euterpe (Holmberg),fem
+401,via,Dec,amarillo,1.27,Semi-natural,Halictidae,Dialictus,D. sp. 4,fem
+402,db13,Dec,azul,2.22,Agroecological,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+403,26o,Dec,azul,2.72,Conventional,Halictidae,Augochloropsis,A. berenice (Smith),fem
+404,bajo,Dec,blanco,1.41,Semi-natural,Halictidae,Halictillus,H. amplilobus (Gonzalez-Vaquero),fem
+405,bajo,Dec,blanco,2.17,Semi-natural,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+406,usner,Dec,azul,2.12,Conventional,Halictidae,Pseudagapostemon,P. (P.) pampeanus (Holmberg),fem
+407,26o,Dec,blanco,2.88,Conventional,Apidae,Gaesischia,G. sp. 1,fem
+408,26o,Dec,blanco,2.71,Conventional,Halictidae,Augochloropsis,A. berenice (Smith),fem
